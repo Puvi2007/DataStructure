@@ -11,6 +11,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 | [0088-merge-sorted-array](https://github.com/Puvi2007/DataStructure/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/Puvi2007/DataStructure/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Puvi2007/DataStructure/tree/master/0169-majority-element) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Puvi2007/DataStructure/tree/master/0215-kth-largest-element-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/Puvi2007/DataStructure/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/Puvi2007/DataStructure/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Puvi2007/DataStructure/tree/master/0724-find-pivot-index) |
@@ -48,11 +49,13 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 | [0075-sort-colors](https://github.com/Puvi2007/DataStructure/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Puvi2007/DataStructure/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Puvi2007/DataStructure/tree/master/0169-majority-element) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Puvi2007/DataStructure/tree/master/0215-kth-largest-element-in-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/Puvi2007/DataStructure/tree/master/0977-squares-of-a-sorted-array) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Puvi2007/DataStructure/tree/master/0169-majority-element) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Puvi2007/DataStructure/tree/master/0215-kth-largest-element-in-an-array) |
 ## Counting
 |  |
 | ------- |
@@ -69,4 +72,12 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Puvi2007/DataStructure/tree/master/0075-sort-colors) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Puvi2007/DataStructure/tree/master/0215-kth-largest-element-in-an-array) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Puvi2007/DataStructure/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
