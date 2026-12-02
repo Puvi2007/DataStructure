@@ -11,6 +11,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 | [0485-max-consecutive-ones](https://github.com/Puvi2007/DataStructure/tree/master/0485-max-consecutive-ones) |
 | [0724-find-pivot-index](https://github.com/Puvi2007/DataStructure/tree/master/0724-find-pivot-index) |
 | [1470-shuffle-the-array](https://github.com/Puvi2007/DataStructure/tree/master/1470-shuffle-the-array) |
+| [1480-running-sum-of-1d-array](https://github.com/Puvi2007/DataStructure/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -23,6 +24,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/Puvi2007/DataStructure/tree/master/0724-find-pivot-index) |
+| [1480-running-sum-of-1d-array](https://github.com/Puvi2007/DataStructure/tree/master/1480-running-sum-of-1d-array) |
 ## Binary Search
 |  |
 | ------- |
