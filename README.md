@@ -9,6 +9,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 | [0035-search-insert-position](https://github.com/Puvi2007/DataStructure/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/Puvi2007/DataStructure/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/Puvi2007/DataStructure/tree/master/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/Puvi2007/DataStructure/tree/master/0169-majority-element) |
 | [0485-max-consecutive-ones](https://github.com/Puvi2007/DataStructure/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/Puvi2007/DataStructure/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Puvi2007/DataStructure/tree/master/0724-find-pivot-index) |
@@ -18,6 +19,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Puvi2007/DataStructure/tree/master/0128-longest-consecutive-sequence) |
+| [0169-majority-element](https://github.com/Puvi2007/DataStructure/tree/master/0169-majority-element) |
 ## Union-Find
 |  |
 | ------- |
@@ -40,4 +42,17 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Puvi2007/DataStructure/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Puvi2007/DataStructure/tree/master/0169-majority-element) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Puvi2007/DataStructure/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Puvi2007/DataStructure/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Puvi2007/DataStructure/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
