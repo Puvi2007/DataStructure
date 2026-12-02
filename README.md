@@ -7,6 +7,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Puvi2007/DataStructure/tree/master/0128-longest-consecutive-sequence) |
+| [0485-max-consecutive-ones](https://github.com/Puvi2007/DataStructure/tree/master/0485-max-consecutive-ones) |
 | [1470-shuffle-the-array](https://github.com/Puvi2007/DataStructure/tree/master/1470-shuffle-the-array) |
 ## Hash Table
 |  |
