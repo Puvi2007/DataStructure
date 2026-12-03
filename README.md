@@ -24,6 +24,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 | [0128-longest-consecutive-sequence](https://github.com/Puvi2007/DataStructure/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/Puvi2007/DataStructure/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/Puvi2007/DataStructure/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/Puvi2007/DataStructure/tree/master/0242-valid-anagram) |
 ## Union-Find
 |  |
 | ------- |
@@ -52,6 +53,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 | [0088-merge-sorted-array](https://github.com/Puvi2007/DataStructure/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Puvi2007/DataStructure/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Puvi2007/DataStructure/tree/master/0215-kth-largest-element-in-an-array) |
+| [0242-valid-anagram](https://github.com/Puvi2007/DataStructure/tree/master/0242-valid-anagram) |
 | [0977-squares-of-a-sorted-array](https://github.com/Puvi2007/DataStructure/tree/master/0977-squares-of-a-sorted-array) |
 ## Divide and Conquer
 |  |
@@ -98,4 +100,8 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Puvi2007/DataStructure/tree/master/0141-linked-list-cycle) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Puvi2007/DataStructure/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
