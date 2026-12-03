@@ -80,4 +80,12 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Puvi2007/DataStructure/tree/master/0215-kth-largest-element-in-an-array) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Puvi2007/DataStructure/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Puvi2007/DataStructure/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
