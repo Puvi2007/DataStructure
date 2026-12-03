@@ -47,6 +47,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 | [0075-sort-colors](https://github.com/Puvi2007/DataStructure/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Puvi2007/DataStructure/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/Puvi2007/DataStructure/tree/master/0141-linked-list-cycle) |
+| [0234-palindrome-linked-list](https://github.com/Puvi2007/DataStructure/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Puvi2007/DataStructure/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/Puvi2007/DataStructure/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
@@ -94,12 +95,14 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Puvi2007/DataStructure/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Puvi2007/DataStructure/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/Puvi2007/DataStructure/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/Puvi2007/DataStructure/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Puvi2007/DataStructure/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Puvi2007/DataStructure/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/Puvi2007/DataStructure/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/Puvi2007/DataStructure/tree/master/0234-palindrome-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -108,4 +111,8 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/Puvi2007/DataStructure/tree/master/0242-valid-anagram) |
+## Stack
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/Puvi2007/DataStructure/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
