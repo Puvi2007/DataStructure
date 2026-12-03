@@ -6,6 +6,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Puvi2007/DataStructure/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/Puvi2007/DataStructure/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/Puvi2007/DataStructure/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Puvi2007/DataStructure/tree/master/0088-merge-sorted-array) |
@@ -21,6 +22,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Puvi2007/DataStructure/tree/master/0001-two-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/Puvi2007/DataStructure/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/Puvi2007/DataStructure/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/Puvi2007/DataStructure/tree/master/0169-majority-element) |
