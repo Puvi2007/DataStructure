@@ -7,6 +7,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Puvi2007/DataStructure/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Puvi2007/DataStructure/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/Puvi2007/DataStructure/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/Puvi2007/DataStructure/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Puvi2007/DataStructure/tree/master/0088-merge-sorted-array) |
@@ -45,6 +46,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Puvi2007/DataStructure/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/Puvi2007/DataStructure/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Puvi2007/DataStructure/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/Puvi2007/DataStructure/tree/master/0141-linked-list-cycle) |
