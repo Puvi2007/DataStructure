@@ -17,6 +17,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 | [0217-contains-duplicate](https://github.com/Puvi2007/DataStructure/tree/master/0217-contains-duplicate) |
 | [0485-max-consecutive-ones](https://github.com/Puvi2007/DataStructure/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/Puvi2007/DataStructure/tree/master/0704-binary-search) |
+| [0706-design-hashmap](https://github.com/Puvi2007/DataStructure/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/Puvi2007/DataStructure/tree/master/0724-find-pivot-index) |
 | [0977-squares-of-a-sorted-array](https://github.com/Puvi2007/DataStructure/tree/master/0977-squares-of-a-sorted-array) |
 | [1470-shuffle-the-array](https://github.com/Puvi2007/DataStructure/tree/master/1470-shuffle-the-array) |
@@ -31,6 +32,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 | [0169-majority-element](https://github.com/Puvi2007/DataStructure/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Puvi2007/DataStructure/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Puvi2007/DataStructure/tree/master/0242-valid-anagram) |
+| [0706-design-hashmap](https://github.com/Puvi2007/DataStructure/tree/master/0706-design-hashmap) |
 ## Union-Find
 |  |
 | ------- |
@@ -107,6 +109,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 | [0203-remove-linked-list-elements](https://github.com/Puvi2007/DataStructure/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Puvi2007/DataStructure/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Puvi2007/DataStructure/tree/master/0234-palindrome-linked-list) |
+| [0706-design-hashmap](https://github.com/Puvi2007/DataStructure/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/Puvi2007/DataStructure/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Puvi2007/DataStructure/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
@@ -132,5 +135,10 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 ## Design
 |  |
 | ------- |
+| [0706-design-hashmap](https://github.com/Puvi2007/DataStructure/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/Puvi2007/DataStructure/tree/master/0707-design-linked-list) |
+## Hash Function
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/Puvi2007/DataStructure/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
