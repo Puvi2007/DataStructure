@@ -144,6 +144,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Puvi2007/DataStructure/tree/master/0009-palindrome-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Puvi2007/DataStructure/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Puvi2007/DataStructure/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Bit Manipulation
