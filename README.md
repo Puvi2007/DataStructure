@@ -7,6 +7,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Puvi2007/DataStructure/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/Puvi2007/DataStructure/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Puvi2007/DataStructure/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/Puvi2007/DataStructure/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/Puvi2007/DataStructure/tree/master/0075-sort-colors) |
@@ -135,6 +136,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Puvi2007/DataStructure/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/Puvi2007/DataStructure/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Puvi2007/DataStructure/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Puvi2007/DataStructure/tree/master/0344-reverse-string) |
@@ -172,4 +174,8 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/Puvi2007/DataStructure/tree/master/1929-concatenation-of-array) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Puvi2007/DataStructure/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
