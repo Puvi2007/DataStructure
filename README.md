@@ -16,6 +16,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 | [0215-kth-largest-element-in-an-array](https://github.com/Puvi2007/DataStructure/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Puvi2007/DataStructure/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Puvi2007/DataStructure/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/Puvi2007/DataStructure/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Puvi2007/DataStructure/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/Puvi2007/DataStructure/tree/master/0704-binary-search) |
 | [0706-design-hashmap](https://github.com/Puvi2007/DataStructure/tree/master/0706-design-hashmap) |
@@ -61,6 +62,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 | [0141-linked-list-cycle](https://github.com/Puvi2007/DataStructure/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Puvi2007/DataStructure/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/Puvi2007/DataStructure/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/Puvi2007/DataStructure/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Puvi2007/DataStructure/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/Puvi2007/DataStructure/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/Puvi2007/DataStructure/tree/master/0977-squares-of-a-sorted-array) |
