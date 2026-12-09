@@ -15,6 +15,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 | [0169-majority-element](https://github.com/Puvi2007/DataStructure/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Puvi2007/DataStructure/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Puvi2007/DataStructure/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Puvi2007/DataStructure/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/Puvi2007/DataStructure/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/Puvi2007/DataStructure/tree/master/0704-binary-search) |
 | [0706-design-hashmap](https://github.com/Puvi2007/DataStructure/tree/master/0706-design-hashmap) |
@@ -34,6 +35,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 | [0169-majority-element](https://github.com/Puvi2007/DataStructure/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Puvi2007/DataStructure/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Puvi2007/DataStructure/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Puvi2007/DataStructure/tree/master/0268-missing-number) |
 | [0706-design-hashmap](https://github.com/Puvi2007/DataStructure/tree/master/0706-design-hashmap) |
 ## Union-Find
 |  |
@@ -48,6 +50,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Puvi2007/DataStructure/tree/master/0035-search-insert-position) |
+| [0268-missing-number](https://github.com/Puvi2007/DataStructure/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/Puvi2007/DataStructure/tree/master/0704-binary-search) |
 ## Two Pointers
 |  |
@@ -70,6 +73,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 | [0215-kth-largest-element-in-an-array](https://github.com/Puvi2007/DataStructure/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Puvi2007/DataStructure/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Puvi2007/DataStructure/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Puvi2007/DataStructure/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/Puvi2007/DataStructure/tree/master/0977-squares-of-a-sorted-array) |
 ## Divide and Conquer
 |  |
@@ -147,12 +151,14 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Puvi2007/DataStructure/tree/master/0009-palindrome-number) |
+| [0268-missing-number](https://github.com/Puvi2007/DataStructure/tree/master/0268-missing-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Puvi2007/DataStructure/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Puvi2007/DataStructure/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2525-categorize-box-according-to-criteria](https://github.com/Puvi2007/DataStructure/tree/master/2525-categorize-box-according-to-criteria) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Puvi2007/DataStructure/tree/master/0268-missing-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Puvi2007/DataStructure/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Matrix
 |  |
