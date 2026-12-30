@@ -23,6 +23,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 | [0706-design-hashmap](https://github.com/Puvi2007/DataStructure/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/Puvi2007/DataStructure/tree/master/0724-find-pivot-index) |
 | [0977-squares-of-a-sorted-array](https://github.com/Puvi2007/DataStructure/tree/master/0977-squares-of-a-sorted-array) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Puvi2007/DataStructure/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1470-shuffle-the-array](https://github.com/Puvi2007/DataStructure/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Puvi2007/DataStructure/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Puvi2007/DataStructure/tree/master/1672-richest-customer-wealth) |
@@ -159,6 +160,7 @@ A collection of Data Structures and Algorithms concepts and coding problems impl
 | [0009-palindrome-number](https://github.com/Puvi2007/DataStructure/tree/master/0009-palindrome-number) |
 | [0268-missing-number](https://github.com/Puvi2007/DataStructure/tree/master/0268-missing-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Puvi2007/DataStructure/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Puvi2007/DataStructure/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Puvi2007/DataStructure/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2525-categorize-box-according-to-criteria](https://github.com/Puvi2007/DataStructure/tree/master/2525-categorize-box-according-to-criteria) |
 ## Bit Manipulation
